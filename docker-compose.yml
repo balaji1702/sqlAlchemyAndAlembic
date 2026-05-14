@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15
+    container_name: sql_playground
+    restart: always
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: learning_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_playground_data:/Users/balaji/my-docker-volume/playgroud
+
+volumes:
+  postgres_playground_data:
