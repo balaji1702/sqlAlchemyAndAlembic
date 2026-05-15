@@ -1,8 +1,9 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
+from .config import settings
 # In production, this would come from an environment variable!
-DATABASE_URL = "postgresql://user:password@localhost:5432/learning_db"
+DATABASE_URL = settings.DATABASE_URL
 
 # The engine is the core interface to the DB
 engine = create_engine(DATABASE_URL, echo=True) # echo=True logs all SQL!
