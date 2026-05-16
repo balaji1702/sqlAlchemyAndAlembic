@@ -1,7 +1,8 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-from .config import settings
+from app.config import settings
+
 # In production, this would come from an environment variable!
 DATABASE_URL = settings.DATABASE_URL
 

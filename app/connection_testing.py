@@ -2,7 +2,7 @@ import os
 from typing import Optional
 from sqlalchemy import create_engine, text
 from sqlalchemy.exc import SQLAlchemyError
-from config import settings
+from app.config import settings
 
 # /Users/balaji/transformation/sqlAlchemyAndAlembic/app/connection_testing.py
 
